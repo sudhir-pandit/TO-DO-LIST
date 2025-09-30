@@ -27,13 +27,6 @@ to_do
       btn1.addEventListener("click", function () {
         newIteam.remove();
       });
-
-      // usertex.addEventListener("keydown", function (e) {
-      //   if (e.key === "Enter") {
-      //     btn.click(); 
-      //   }
-      // });
-
       ul.appendChild(newIteam);
       console.log(usertex.value);
       usertex.value = "";
