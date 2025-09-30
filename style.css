@@ -1,0 +1,132 @@
+
+
+
+   
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.todo-container {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+  width: 400px;
+  text-align: center;
+  max-height: 600px;       
+  display: flex;
+  flex-direction: column;
+}
+
+
+h2 {
+  font-size: 32px;
+  font-weight: 900;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+
+#main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#tex {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 2px solid #333;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+#tex:focus {
+  border-color: #66a6ff;
+  box-shadow: 0 0 8px rgba(102,166,255,0.6);
+}
+
+
+#add-btn {
+  background: #66a6ff;
+  color: white;
+  font-size: 16px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 15px;
+}
+#add-btn:hover {
+  background: #4d8be8;
+}
+
+
+#sav {
+  list-style: none;
+  width: 100%;
+  padding: 0;
+  margin-top: 10px;
+
+  max-height: 300px; 
+  overflow-y: auto;
+  scrollbar-width: thin; 
+}
+
+#sav::-webkit-scrollbar {
+  width: 6px;
+}
+#sav::-webkit-scrollbar-thumb {
+  background: #66a6ff;
+  border-radius: 10px;
+}
+#sav::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+
+li {
+  background: #f9f9f9;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+li:hover {
+  transform: scale(1.02);
+}
+
+.main {
+  background: #ff4d4d;
+  color: white;
+  font-size: 14px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.main:hover {
+  background: #e63e3e;
+}
